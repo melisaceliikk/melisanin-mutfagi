@@ -100,7 +100,7 @@ form label {
     font-weight: bold;
 }
 
-form input,
+form input:not([type="radio"]):not([type="checkbox"]),
 form select,
 form textarea {
     padding: 12px;
@@ -196,4 +196,30 @@ tr:nth-child(even) {
     .menu-container {
         grid-template-columns: 1fr;
     }
+}
+
+iframe {
+    border: 0;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px;
 }
