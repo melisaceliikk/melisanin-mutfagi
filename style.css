@@ -249,14 +249,17 @@ nav a {
 }
 
 .menu-card {
-    padding: 6px;
-    min-width: 0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 220px;
 }
 
 .menu-card img {
-    height: 90px;
     width: 100%;
+    height: 150px;
     object-fit: cover;
+    border-radius: 8px;
 }
 
 .menu-card h3 {
@@ -265,4 +268,5 @@ nav a {
 
 .menu-card p {
     font-size: 11px;
+}
 }
