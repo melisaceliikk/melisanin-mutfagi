@@ -27,15 +27,20 @@ header h1 {
 /* Menü */
 nav {
     background-color: #c58b58;
-    text-align: center;
-    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+    padding: 15px 5px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 0;
     font-weight: bold;
+    white-space: nowrap;
 }
 
 nav a:hover {
