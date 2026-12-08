@@ -396,8 +396,3 @@ nav a {
     font-weight: bold;
     text-decoration: none;
 }
-
-nav a.active {
-    border-bottom: 3px solid white;
-    padding-bottom: 7px;
-}
