@@ -223,3 +223,17 @@ nav a {
     text-decoration: none;
     padding: 10px;
 }
+@media screen and (max-width: 700px) {
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        padding: 6px;
+        font-size: 14px;
+    }
+}
