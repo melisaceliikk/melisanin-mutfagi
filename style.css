@@ -397,23 +397,7 @@ nav a {
     text-decoration: none;
 }
 
-@media screen and (max-width: 700px) {
-    .welcome-section,
-    .daily-card {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .welcome-section img,
-    .daily-card img {
-        width: 100%;
-    }
-
-    .features-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .welcome-text h2 {
-        font-size: 24px;
-    }
+nav a.active {
+    border-bottom: 3px solid white;
+    padding-bottom: 7px;
 }
