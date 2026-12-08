@@ -242,3 +242,25 @@ nav a {
         font-size: 14px;
     }
 }
+@media screen and (max-width: 450px) {
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .menu-card {
+        padding: 8px;
+    }
+
+    .menu-card img {
+        height: 110px;
+    }
+
+    .menu-card h3 {
+        font-size: 14px;
+    }
+
+    .menu-card p {
+        font-size: 12px;
+    }
+}
