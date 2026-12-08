@@ -293,12 +293,127 @@ nav a {
     margin-bottom: 25px;
 }
 
-.hero-button {
-    display: inline-block;
-    background: #fff4e8;
+.home-content {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: #fff3e5;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-text h2 {
     color: #754329;
-    padding: 12px 25px;
-    border-radius: 25px;
-    text-decoration: none;
+    font-size: 30px;
+}
+
+.welcome-text p {
+    line-height: 1.8;
+}
+
+.section-label {
+    color: #b87542;
     font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-section img {
+    width: 45%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.features-section,
+.daily-section {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.features-section h2,
+.daily-section h2 {
+    color: #754329;
+    margin-bottom: 25px;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    background: white;
+    padding: 22px 12px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.09);
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    color: #8b4b2b;
+}
+
+.feature-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.daily-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 18px;
+    background: #fff3e5;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.daily-card img {
+    width: 40%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.daily-card a {
+    color: #8b4b2b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 700px) {
+    .welcome-section,
+    .daily-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-section img,
+    .daily-card img {
+        width: 100%;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-text h2 {
+        font-size: 24px;
+    }
 }
